@@ -1,0 +1,22 @@
+{
+  "wheel_id": 1167,
+  "structure": "umbrella",
+  "slug": "garagedoorrepairsaustralia-156",
+  "project": "garage-door-repair-services-faq-750d34a32daf712dbc03216dcaf6ee9",
+  "parent_t1_ref": "garagedoorrepairsaustralia-014",
+  "node_role": "buffer",
+  "money_target": "garagedoorrepairsaustralia.com.au",
+  "primary_kw": "garage door repair services faq",
+  "intended_url": "http://garage-door-repair-services-faq-750d34a32daf712dbc03216dcaf6ee9.s3-website-ap-southeast-2.amazonaws.com/index.html",
+  "tier": "T2",
+  "writeback_nonce": "128d0b52085858d3",
+  "links": [
+    {
+      "target_url": "https://aumedia.neocities.org/garage-door-repair-services/",
+      "anchor": "this garage door repair services guide",
+      "rel": "follow",
+      "target_type": "cloud",
+      "anchor_type": "partial"
+    }
+  ]
+}
